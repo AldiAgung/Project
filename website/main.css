@@ -8,54 +8,71 @@ body{
     background-image: linear-gradient(rgba(255, 15, 15, 0.499), rgba(193, 115, 115, 0.547));
 }
 
-h1 {
+.kontainer-halaman h1 {
     text-align: center;
     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
-.logoo{
+.kontainer-halaman {
+    margin: 0 auto;
+    max-width: 1140px;
+    text-align: center;
+}
+
+.logo{
     left: 0;
 }
 
 .Informasi {
-    /* padding: min(1em 5%); */
-    border-radius: 0.4em;
-    /* border: 0.5px solid black; */
-    max-width: 790px;
+    /* border-radius: 0.4em; */
+    position: relative;
     margin-top: 5em;
-    margin-left: 23%;
     text-align: center;
+    display: absolute;
 }
 
 .Informasi p {
     text-align: center;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    display: absolute;
     font-size: 25px;
-    /* color:; */
 }
 
 .Tombol-masuk {
-    display: inline-block;
     position: relative;
     cursor: pointer;
     border-radius: 10px;
     font-size: 18px;
-    text-align: center;
+    margin-top: 8em;
     padding: 1em;
     border-color: tomato;
     color: rgb(22, 21, 21);
     background-color: rgb(243, 145, 145);
 }
 
+.Tombol-masuk::after {
+    
+}
+
 @media screen and (max-width: 960px){
-    .konten-utama h1{
+    .kontainer-halaman h1{
         margin-left: 70px;
     }
 
     .Informasi p {
         margin-right: 7px;
         display: flex;
+    }
+
+    .Copyright{
+    left: 0;
+    bottom: 0;
+    padding: 3px;
+    width: 100% auto;
+    color: rgb(66, 244, 190);
+    background-image: linear-gradient( rgba(102, 78, 78, 0.512));
+    border: 15px;
+    opacity: 1;
+    position: fixed;
     }
 }
 

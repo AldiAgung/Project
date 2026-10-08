@@ -1,5 +1,16 @@
 const tombolFilter = document.querySelectorAll(".filter-btn");
 const itemGaleri = document.querySelectorAll(".item-galeri");
+var kotakgambarPenuh = document.getElementById("gambarBesar");
+var gambarPenuh = document.getElementById("gambar-Besar");
+
+function bukaGambar(pic) {
+    kotakgambarPenuh.style.display = "flex";
+    gambarPenuh.src = pic;
+}
+
+function tutupGambar() {
+    kotakgambarPenuh.style.display = "none";
+}
 
 tombolFilter.forEach((button) => {
     button.addEventListener("click", () => {

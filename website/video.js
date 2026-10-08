@@ -1,5 +1,11 @@
 const tombolFilter = document.querySelectorAll(".filter-btn");
-const itemGaleri = document.querySelectorAll(".item-galeri");
+const itemGaleri = document.querySelectorAll(".item-video");
+
+const uploadVid = iframe => {
+    const idChannel = ''
+    const idPengguna = '' 
+    const 
+}
 
 tombolFilter.forEach((button) => {
     button.addEventListener("click", () => {

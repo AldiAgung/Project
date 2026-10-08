@@ -7,41 +7,42 @@
         <link rel = "stylesheet" href = "menu.css">
     </head>
     <body>
-    <button class= "Tombol-pengaturan " onclick="location.href = 'Main.html' "> Balik</button>
-    <h1> Beranda </h1>
-    <p> Halaman ini adalah tempat bagi orang-orang yang ingin menemukan informasi tentang organisasi anomali ini </p>
-    <div class="gambar-galeri" id= "kotakGambarpenuh">
-        <img src = "" onclick="opengambarPenuh(this.src)">
-        <img src = "" onclick="opengambarPenuh(this.src)">
-        <img src = "" onclick="opengambarPenuh(this.src)">
-        <img src = "" onclick="opengambarPenuh(this.src)">
-    </div>
+        <div class = "kontainer-halaman"> 
+            <button class= "Tombol-pengaturan" onclick="location.href = 'Main.html'"> Balik</button>
+            <h1> Beranda </h1>
+            <p> Halaman ini adalah tempat bagi orang-orang yang ingin menemukan informasi tentang organisasi anomali ini </p>
+            <div class="gambar-galeri" id= "kotakGambarpenuh">
+                <img src = "" onclick="opengambarPenuh(this.src)">
+                <img src = "" onclick="opengambarPenuh(this.src)">
+                <img src = "" onclick="opengambarPenuh(this.src)">
+                <img src = "" onclick="opengambarPenuh(this.src)">
+            </div>
 
-    <div class="karosel">
-        <div class="grup">
-            <div class="card">1</div>
-            <div class="card">2</div>
-            <div class="card">3</div>
-            <div class="card">4</div>
-            <div class="card">5</div>
-            <div class="card">6</div>
+            <div class="karosel">
+                <div class="grup">
+                    <div class="card">1</div>
+                    <div class="card">2</div>
+                    <div class="card">3</div>
+                    <div class="card">4</div>
+                    <div class="card">5</div>
+                    <div class="card">6</div>
+                </div>
+                <div aria-hidden class="grup">
+                    <div class="card">1</div>
+                    <div class="card">2</div>
+                    <div class="card">3</div>
+                    <div class="card">4</div>
+                    <div class="card">5</div>
+                    <div class="card">6</div>
+                </div>
+            </div>
+
+            <div class = "wrapper-tombol">
+                <button class= "Tombol-pilihan" style= "float:center" onclick="location.href = 'video.html' ">  Video</button>
+                <button class= "Tombol-pilihan" onclick="location.href = 'galeri.html' ">  Galeri</button>
+                <button class= "Tombol-pilihan" onclick="location.href = '' ">  Tentang</button>    
+            </div>
         </div>
-        <div aria-hidden class="grup">
-            <div class="card">1</div>
-            <div class="card">2</div>
-            <div class="card">3</div>
-            <div class="card">4</div>
-            <div class="card">5</div>
-            <div class="card">6</div>
-        </div>
-    </div>
-
-    <div class = "wrapper-tombol">
-        <button class= "Tombol-pilihan" style= "float:center" onclick="location.href = 'video.html' ">  Video</button>
-        <button class= "Tombol-pilihan" onclick="location.href = '' ">  Galeri</button>
-        <button class= "Tombol-pilihan" onclick="location.href = '' ">  Tentang</button>    
-    </div>
-
     <script>
     const kotakGambarpenuh = document.getElementById("kotakGambarpenuh");
     const gambarPenuh = document.getElementById("gambarPenuh");
