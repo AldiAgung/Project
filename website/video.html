@@ -4,34 +4,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Video</title>
-    <link rel = "stylesheet" href = "video.css">
+    <link rel="stylesheet" href="video.css">
     </head>
     <body>
-    <div class = "kontainer-video"> 
+    <div class="kontainer-video"> 
         <h1> Video</h1>
         <p> Ini adalah halaman video untuk menampilkan konten video terkait organisasi kami. Beberapa video yang menampilkan kegiatan, wawancara, dan dokumentasi lainnya akan dimasukan ke dalam sini untuk memberikan gambaran lebih jelas tentang siapa kami dan apa yang kami lakukan. Beberapa dari video yang ada, merupakan kenang-kenangan dari apa yang kami selalu lakukan. Sekaligus pula, dengan adanya video-video tersebut dapat mengingatkan bagaimana waktu-waktu tersebut dialami.</p>
         <P> Silakan melihat-lihat!!</P>
 
         <div class = "tombol-filter">
-            <button class = "filter-btn active" data-filter = "semua"> semua </button>
-            <button class = "filter-btn" data-filter = "event"> event </button>
-            <button class = "filter-btn" data-filter = "foto-biasa"> biasa </button>
+            <button class="filter-btn active" data-filter="semua"> Semua </button>
+            <button class="filter-btn" data-filter = "event"> Event </button>
+            <button class="filter-btn" data-filter = "biasa"> Biasa </button>
         </div>
 
-            <div class = "grid-video">
-                <div class = "item-video semua">
-                    <iframe src="https://www.youtube.com/embed/MJN75_27VYE" title="video 1" frameborder = "0" allow ="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-                </div>
-
-                <div class = "item-galeri semua">
-                    <img src = "gambar/IMG_20230314_170905.jpg" alt = "Furi1">
-                </div>
-
-                <div class = "item-galeri semua">
-                    <img src = "gambar/IMG_20230314_170905.jpg" alt = "Furi1">
-                </div>
+        <div class = "grid-video">
+            <div class="item-video semua">
+                <iframe class="Videoterbaru" src="https://www.youtube.com/embed/MJN75_27VYE" vnum="0"title="video 1" frameborder = "0" allow ="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>  
+            </div>
+            <div class="item-video event">
+                <iframe class="Videoterbaru" vnum="1"title="video 2" frameborder="0" allow ="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+            <div class="item-video biasa">
+                <iframe class="Videoterbaru" vnum="2"title="video 3" frameborder="0" allow ="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
             </div>
         </div>
-    <script src = "video.js"> </script>
+    </div>
+    <script src="video.js"> </script>
     </body>
 </html>

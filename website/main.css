@@ -49,9 +49,9 @@ body{
     background-color: rgb(243, 145, 145);
 }
 
-.Tombol-masuk::after {
+/* .Tombol-masuk::after {
     
-}
+} */
 
 @media screen and (max-width: 960px){
     .kontainer-halaman h1{
