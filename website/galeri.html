@@ -4,36 +4,36 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Video</title>
-    <link rel ="stylesheet" href ="galeri.css">
+    <link rel="stylesheet" href ="galeri.css">
     </head>
     <body>
-    <div class ="kontainer-galeri">
-        <h1> Galeri </h1>
-        <p> Selamat datang di halaman galeri!!. Jadi tuh yaaa, disini banyak foto kenangan yang udah dilaluin sama anggota-anggota kelompok anomali ini. </p>
-
+    <div class="kontainer-galeri">
+        <button class="Tombol-balik" onclick="location.href='Menu.html'">Balik</button>
+        <h1>Galeri</h1>
+        <p>Selamat datang di halaman galeri!!. Jadi tuh yaaa, disini banyak foto kenangan yang udah dilaluin sama anggota-anggota kelompok anomali ini.</p>
+        <!-- Tombol filter -->
+        <div class ="tombol-filter">
+            <button class="filter-btn active" data-filter="semua">Semua</button>
+            <button class="filter-btn" data-filter="event">Event</button>
+            <button class="filter-btn" data-filter="biasa">Biasa</button>
+        </div>
+        <!-- Buat naro gambar -->
+        <div class="grid-galeri">
+            <div class="item-galeri semua">
+                <img src="gambar/IMG_20230314_170905.jpg" alt="Furi1" onclick="bukaGambar(this.src)">
+            </div>
+            <div class="item-galeri event">
+                <img src="gambar/IMG_20230314_170905.jpg" alt="Furi1" onclick="bukaGambar(this.src)">
+            </div>
+            <div class="item-galeri biasa">
+                <img src="gambar/IMG_20230314_170905.jpg" alt="Furi1" onclick="bukaGambar(this.src)">
+            </div>
+        </div>
         <div class="gambarBesar" id="gambarBesar">
             <img src="gambar/" id="gambar-Besar">
-            <span onclick="tutupGambar()">X</span>
-        </div>
-        
-        <div class ="tombol-filter">
-            <button class = "filter-btn active" data-filter = "semua"> Semua </button>
-            <button class = "filter-btn" data-filter = "event"> Event </button>
-            <button class = "filter-btn" data-filter = "biasa"> Biasa </button>
-        </div>
-
-        <div class ="grid-galeri">
-            <div class ="item-galeri semua">
-                <img src = "gambar/IMG_20230314_170905.jpg" alt = "Furi1" onclick="bukaGambar(this.src)">
-            </div>
-            <div class ="item-galeri event">
-                <img src = "gambar/IMG_20230314_170905.jpg" alt = "Furi1" onclick="bukaGambar(this.src)">
-            </div>
-            <div class ="item-galeri biasa">
-                <img src ="gambar/IMG_20230314_170905.jpg" alt = "Furi1" onclick="bukaGambar(this.src)">
-            </div>
+            <span onclick="tutupGambar()">x</span>
         </div>
     </div>
-    <script src ="gambar.js"> </script>
+    <script src="gambar.js"> </script>
 </body>
 </html>

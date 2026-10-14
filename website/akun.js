@@ -1,22 +1,21 @@
 const form = document.getElementById('form')
-const namapertama_input = document.getElementById('')
-const email_input = document.getElementById('')
-const peweh_input = document.getElementById('')
-const berulangpeweh_input = document.getElementById('')
+const masukinNamapertama = document.getElementById('inputnamapengguna')
+const email_input = document.getElementById('masukinemail')
+const peweh_input = document.getElementById('masukinPeweh')
+const berulangpeweh_input = document.getElementById('peweh_input_ulang')
 const pesan_error = document.getElementById('')
 
 form.addEventListener('submit', (e) => {
     // e.preventDefault()
-
     let error = []
-    if (namapertama_input){
-        error = getSignupFormErrors(namapertama_input.value, email_input.value, peweh_input.value, berulangpeweh_input.value)
+    if (masukinNamapertama){
+        error = getSignupFormErrors(masukinNamapertama.value, email_input.value, peweh_input.value, berulangpeweh_input.value)
     }
     else {
         error = getLoginFormErrors(email_input.value, peweh_input.value)
     }
 
-    if (error > 0){
+    if(error.length > 0){
         e.preventDefault()
         pesan_error.innerText = error.join(". ")
     }
@@ -26,8 +25,8 @@ function getSignupFormErrors(namaPertama, email, password, ulangPassword){
     let error = []
 
     if(namaPertama === '' || namaPertama === null){
-        error.push('Nama pertama dibutuhin')
-        namapertama_input.parentElement.classList.add('incorrect')
+        error.push('Nama dibutuhin')
+        masukinNamapertama.parentElement.classList.add('incorrect')
     }
 
     if(email === '' || email === null){
@@ -39,6 +38,19 @@ function getSignupFormErrors(namaPertama, email, password, ulangPassword){
         error.push('Password dibutuhin')
         peweh_input.parentElement.classList.add('incorrect')
     }
-
+    if (berulangpeweh_input !== peweh_input){
+        error.push('PEWEH NGGAK SAMA')
+        peweh_input.parentElement.classList.add('incorrect')
+        berulangpeweh_input.parentElement.classList.add('incorrect')
+    }
     return error;
 }
+
+const semuaInput = [masukinNamapertama, email_input, peweh_input, berulangpeweh_input]
+semuaInput.forEach(input => {
+    input.addEventListener('input', () => {
+        if (input.parentElement.classList.contains('incorrect')){
+            input.parentElement.classList.remove('incorrect')
+        }
+    })
+})

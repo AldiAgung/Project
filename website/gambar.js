@@ -7,7 +7,6 @@ function bukaGambar(pic) {
     kotakgambarPenuh.style.display = "flex";
     gambarPenuh.src = pic;
 }
-
 function tutupGambar() {
     kotakgambarPenuh.style.display = "none";
 }

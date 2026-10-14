@@ -1,16 +1,31 @@
 *{
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
 body{
-    height: 100vh;
     background-image: linear-gradient(rgba(255, 15, 15, 0.499), rgba(193, 115, 115, 0.547));
+    height: 100vh; 
+    overflow: hidden;
 }
 
+/* .logoo{
+    z-index: -99;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+.logo{
+    width: 50px;
+} */
 .kontainer-halaman h1 {
+    top: 2;
     text-align: center;
+    margin-top: .5em;
     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding-top: 80px;
 }
 
 .kontainer-halaman {
@@ -19,16 +34,12 @@ body{
     text-align: center;
 }
 
-.logo{
-    left: 0;
-}
-
 .Informasi {
     /* border-radius: 0.4em; */
     position: relative;
     margin-top: 5em;
     text-align: center;
-    display: absolute;
+    /* display: absolute; */
 }
 
 .Informasi p {
@@ -60,14 +71,13 @@ body{
 
     .Informasi p {
         margin-right: 7px;
-        display: flex;
     }
 
     .Copyright{
     left: 0;
     bottom: 0;
     padding: 3px;
-    width: 100% auto;
+    width: 100%;
     color: rgb(66, 244, 190);
     background-image: linear-gradient( rgba(102, 78, 78, 0.512));
     border: 15px;
@@ -82,7 +92,7 @@ body{
     padding: 3px;
     width: 100%;
     color: rgb(66, 244, 190);
-    background-image: linear-gradient( rgba(102, 78, 78, 0.512));
+    background-color: rgba(102, 78, 78, 0.512);
     border: 15px;
     opacity: 1;
     position: fixed;

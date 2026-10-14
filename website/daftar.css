@@ -1,0 +1,146 @@
+*{ 
+    padding: 0;
+    margin: 0;
+}
+
+html {
+    font-size: 12pt;
+    text-align: center;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+
+body{
+    min-height: 100vh;
+    background-color: linear-gradient(to bottom, rgba(rgb(221, 233, 134)), rgba(rgb(187, 132, 214)));
+    background-size: cover;
+    overflow: hidden;
+}
+
+.wrapper{
+    box-sizing: border-box;
+    background-color: violet;
+    height: 100vh;
+    padding: 10px;
+    width: (40%, 600px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.Tombol-balik{
+    cursor: pointer;    
+    position: absolute;
+    left: 0;
+    top: 1;
+    border-radius: 0px 0px 0px 0px;
+    font-size: 18px;
+    padding: 1em;
+    padding-right: 10em;
+    border-color: rgb(206, 177, 172, 0.6);
+    color: rgb(22, 21, 21);
+    background-color: transparent rgb(254, 244, 244);
+}
+
+h1{
+    font-size: 3rem;
+    font-weight: 900;
+    margin-left: .7em;
+    text-transform: uppercase;
+}
+
+form {
+    width: min(400px, 100%);
+    margin-top: 20px;
+    margin-bottom: 50px;
+    display: flex;
+    padding: 10px;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+form > div {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+form label {
+    flex-shrink: 0;
+    height: 50px;
+    width: 50px;
+    border-radius: 10px 0 0 10px;
+    fill: cyan;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 500;
+}
+
+form input {
+    box-sizing: border-box;
+    flex-grow: 1;
+    min-width: 0;
+    height: 50px;
+    padding: 1em;
+    border-left: none;
+    font: inherit;
+    border-radius: 10px 10px 10px 10px;
+    border: 1px;
+    background-color: beige;
+    transition: 150ms ease;
+}
+
+form input:hover{
+    border: 2px solid rgb(187, 132, 214);
+}
+
+/* form input:focus{
+    outline: none;
+    border-color: rgb(45, 39, 246);
+} */
+
+div:has(input:focus) > label{
+    color: black;
+}
+
+form input::placeholder{
+    color: gray;
+}
+
+form button{
+    margin-top: 10px;
+    border: 5px;
+    border-radius: 1000px;
+    padding: .85em 4em;
+    background-color: blueviolet;
+    color: rgb(68, 201, 190);
+    font:inherit;
+    margin-left: 3em;
+    font-weight: 600;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 150ms ease;
+}
+
+form button:hover{
+    background-color: rgb(218, 35, 77);
+}
+
+form button:focus{
+    outline: none;
+    background-color: yellowgreen;
+}
+
+a{
+    text-decoration: none;
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
+#pesan_erorr{
+    color: crimson;
+}

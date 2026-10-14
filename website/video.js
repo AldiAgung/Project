@@ -2,17 +2,17 @@ const tombolFilter = document.querySelectorAll(".filter-btn");
 const itemGaleri = document.querySelectorAll(".item-video");
 
 const uploadVid = iframe => {
-    const idChannel = ''
+    const idChannel = 'UCoISTicDN5jYbMdm93USs-g'
     const linkChannel = encodeURIComponent(`https://www.youtube.com/feeds/videos.xml?channel_id=${idChannel}`)
     const URL = `https://api.rss2json.com/v1/api.json?rss_url=${linkChannel}`
 
     fetch(URL)
-    .then(respon => respon.json())
+    .then(response => response.json())
     .then(result => {
         const nomorVideo  = iframe.getAttribute('vnum')
         const link = result.items[nomorVideo].link
-        const id = link.substring(link.indexOf('=') + 1)
-        iframe.setAttribute('src', `https://youtube.com/embed/${id}?controls=0&autoplay=1 `)
+        const id = link.substring(link.indexOf('=') + 1)     
+        iframe.setAttribute('src', `https://youtube.com/embed/${id}?controls=0&autoplay=1`)
     })
     .catch(error => console.log('error', error))
     const iframe = document.getElementsByClassName('Videoterbaru')

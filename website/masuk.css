@@ -20,18 +20,32 @@ body{
     box-sizing: border-box;
     background-color: violet;
     height: 100vh;
-    width: (40%, 600px);
     padding: 10px;
-    border-radius: 0 20px 20px 0;
+    width: (40%, 600px);
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
 }
 
+.Tombol-balik{
+    cursor: pointer;    
+    position: absolute;
+    border-radius: 10px;
+    margin-right: 2em;
+    font-size: 18px;
+    text-align: left;
+    right: 0;
+    padding: 0.50em;
+    border-color: tomato;
+    color: rgb(22, 21, 21);
+    background-color: rgb(243, 145, 145);
+}
+
 h1{
     font-size: 3rem;
     font-weight: 900;
+    margin-left: .7em;
     text-transform: uppercase;
 }
 
@@ -40,6 +54,7 @@ form {
     margin-top: 20px;
     margin-bottom: 50px;
     display: flex;
+    padding: 10px;
     flex-direction: column;
     align-items: center;
     gap: 10px;
@@ -55,4 +70,77 @@ form label {
     flex-shrink: 0;
     height: 50px;
     width: 50px;
+    border-radius: 10px 0 0 10px;
+    fill: cyan;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 500;
+}
+
+form input {
+    box-sizing: border-box;
+    flex-grow: 1;
+    min-width: 0;
+    height: 50px;
+    padding: 1em;
+    border-left: none;
+    font: inherit;
+    border-radius: 10px 10px 10px 10px;
+    border: 1px;
+    background-color: beige;
+    transition: 150ms ease;
+}
+
+form input:hover{
+    border: 2px solid rgb(187, 132, 214);
+}
+
+/* form input:focus{
+    outline: none;
+    border-color: rgb(45, 39, 246);
+} */
+
+div:has(input:focus) > label{
+    color: black;
+}
+
+form input::placeholder{
+    color: gray;
+}
+
+form button{
+    margin-top: 10px;
+    border: 5px;
+    border-radius: 1000px;
+    padding: .85em 4em;
+    background-color: blueviolet;
+    color: rgb(68, 201, 190);
+    font:inherit;
+    margin-left: 3em;
+    font-weight: 600;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 150ms ease;
+}
+
+form button:hover{
+    background-color: rgb(218, 35, 77);
+}
+
+form button:focus{
+    outline: none;
+    background-color: yellowgreen;
+}
+
+a{
+    text-decoration: none;
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
+#pesan_erorr{
+    color: crimson;
 }

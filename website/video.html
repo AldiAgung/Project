@@ -7,29 +7,33 @@
     <link rel="stylesheet" href="video.css">
     </head>
     <body>
-    <div class="kontainer-video"> 
-        <h1> Video</h1>
-        <p> Ini adalah halaman video untuk menampilkan konten video terkait organisasi kami. Beberapa video yang menampilkan kegiatan, wawancara, dan dokumentasi lainnya akan dimasukan ke dalam sini untuk memberikan gambaran lebih jelas tentang siapa kami dan apa yang kami lakukan. Beberapa dari video yang ada, merupakan kenang-kenangan dari apa yang kami selalu lakukan. Sekaligus pula, dengan adanya video-video tersebut dapat mengingatkan bagaimana waktu-waktu tersebut dialami.</p>
-        <P> Silakan melihat-lihat!!</P>
+        <!-- Kontainer -->
+    <div class="kontainer-video">
+        <button class="Tombol-balik" onclick="location.href='Menu.html'">Balik</button>
+        <h1>Video</h1>
+        <p>Ini adalah halaman video untuk menampilkan konten video terkait organisasi kami. Beberapa video yang menampilkan kegiatan, dan dokumentasi lainnya akan dimasukan ke dalam sini untuk memberikan gambaran lebih jelas tentang siapa kami dan apa yang kami lakukan. Beberapa dari video yang ada, merupakan kenang-kenangan dari apa yang kami selalu lakukan. Sekaligus pula, dengan adanya video-video tersebut dapat mengingatkan bagaimana waktu-waktu tersebut dialami.</p>
+        <P>Silakan melihat-lihat!!</P>
 
-        <div class = "tombol-filter">
-            <button class="filter-btn active" data-filter="semua"> Semua </button>
-            <button class="filter-btn" data-filter = "event"> Event </button>
-            <button class="filter-btn" data-filter = "biasa"> Biasa </button>
+        <!-- Tombol filter -->
+        <div class="tombol-filter">
+            <button class="filter-btn active" data-filter="semua">Semua</button>
+            <button class="filter-btn" data-filter="event">Event</button>
+            <button class="filter-btn" data-filter="biasa">Biasa</button>
         </div>
 
-        <div class = "grid-video">
+        <!-- Videonya -->
+        <div class="grid-video">
             <div class="item-video semua">
-                <iframe class="Videoterbaru" src="https://www.youtube.com/embed/MJN75_27VYE" vnum="0"title="video 1" frameborder = "0" allow ="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>  
+                <iframe class="Videoterbaru" src="https://www.youtube.com/embed/MJN75_27VYE" vnum="0"title="video 1" frameborder = "0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>  
             </div>
             <div class="item-video event">
                 <iframe class="Videoterbaru" vnum="1"title="video 2" frameborder="0" allow ="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
             </div>
             <div class="item-video biasa">
-                <iframe class="Videoterbaru" vnum="2"title="video 3" frameborder="0" allow ="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                <iframe class="Videoterbaru" src="https://www.youtube.com/embed/MJN75_27VYE" vnum="2"title="video 1" frameborder = "0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
             </div>
         </div>
     </div>
-    <script src="video.js"> </script>
+    <script src="video.js"></script>
     </body>
 </html>
