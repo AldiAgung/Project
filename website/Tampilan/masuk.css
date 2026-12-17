@@ -32,11 +32,12 @@ body{
     cursor: pointer;    
     position: absolute;
     border-radius: 10px;
-    margin-right: 2em;
     font-size: 18px;
-    text-align: left;
-    right: 0;
-    padding: 0.50em;
+    margin-top: 20px;
+    text-indent: 2em;
+    margin-left: 25px;
+    left: 0;
+    padding: 20px 3em 20px 20px;
     border-color: tomato;
     color: rgb(22, 21, 21);
     background-color: rgb(243, 145, 145);

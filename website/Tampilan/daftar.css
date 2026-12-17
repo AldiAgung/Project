@@ -31,15 +31,16 @@ body{
 .Tombol-balik{
     cursor: pointer;    
     position: absolute;
-    left: 0;
-    top: 1;
-    border-radius: 0px 0px 0px 0px;
+    border-radius: 10px;
     font-size: 18px;
-    padding: 1em;
-    padding-right: 10em;
-    border-color: rgb(206, 177, 172, 0.6);
+    margin-top: 20px;
+    text-indent: 2em;
+    margin-left: 25px;
+    left: 0;
+    padding: 20px 3em 20px 20px;
+    border-color: tomato;
     color: rgb(22, 21, 21);
-    background-color: transparent rgb(254, 244, 244);
+    background-color: rgb(243, 145, 145);
 }
 
 h1{

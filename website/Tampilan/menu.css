@@ -7,7 +7,7 @@ body {
 .kontainer-halaman p {
     font-size: 20px;    
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    margin-left: 15px;
+    margin-left: 3.3em;
 }
 
 .kontainer-halaman h1 {
@@ -72,7 +72,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 1em;
+    gap: 2em;
     animation: spin 20s infinite linear;
     padding-right: 1em;
 }
@@ -82,7 +82,7 @@ body {
     height: 4em;
     padding: 1em;
     z-index: -999;
-    background-color: rgba(128, 221, 156);
+    background-color: rgba(128, 221, 156, 0.618);
     /* co */
     box-shadow: 0 10px 25px rgba(206, 206, 226, 0.5);
     font-size: 3rem;
